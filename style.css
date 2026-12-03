@@ -486,3 +486,84 @@ header button h3{
     height: 90%;
     object-fit: cover;
 }
+
+.container6 {
+    width: 100%;
+    background: #f7f5ff;
+    overflow: hidden;
+}
+
+.div55 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 55px;
+}
+
+.div56 {
+    font-size: 36px;
+    text-align: center;
+    line-height: 1.4;
+    color: #303030;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.div57 {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #888;
+    margin-bottom: 22px;
+}
+
+.div58 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.div59,
+.div61,
+.div63,
+.div65 {
+    height: 315px;
+    background: #fff;
+    border-radius: 13px;
+    padding: 22px 56px;
+}
+.div59 p,
+.div61 p,
+.div63 p,
+.div65 p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #555;
+    text-align: left;
+}
+
+.div67 {
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.7;
+    color: #777;
+    margin-top: 24px;
+    margin-bottom: 14px;
+}
+
+.div68 {
+    width: 160px;
+    height: 35px;
+    background: #ed5953;
+    color: white;
+    border: none;
+     border-radius: 15px;
+    border-bottom-left-radius: 50px ;
+    border-top-right-radius: 50px ;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+
