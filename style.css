@@ -70,7 +70,6 @@ header button h3{
     padding-left: 50px;
     padding-top: 50px;
     display: flex;
-    
     background-color: #F5F4FF;
 }
 .div4 {
@@ -139,7 +138,6 @@ header button h3{
     gap: 25px;
     padding: 40px 20px;
 }
-
 .card {
     display: flex;
     align-items: center;
@@ -150,40 +148,32 @@ header button h3{
     border-radius: 12px;
     padding: 10px 25px;
 }
-
 .card p {
     font-size: 10px;
     color: #777;
     line-height: 15px;
 }
-
 .icon {
     font-size: 23px;
 }
-
 .purple {
     color: #9271e8;
 }
-
 .red {
     color: #ed7777;
 }
-
 .green {
     color: #55b99a;
 }
-
 .yellow {
     color: #e8c64d;
 }
-
 .container2 {
     width: 100%;
     background-color: #f6f3ff;
     padding: 30px 0px;
     min-height: 600px;
 }
-
 .container2 h1 {
     text-align: center;
     font-size: 36px;
@@ -191,44 +181,37 @@ header button h3{
     line-height: 1.4;
     margin-bottom: 25px;
 }
-
-.div7 {
+.div6 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 50px;
 }
-
-.div8 {
+.div7 {
     width: 45%;
     display: flex;
     justify-content: center;
 }
-
-.div8 img {
+.div7 img {
     width: 100%;
     max-width: 480px;
 }
-
-.div9 {
+.div8 {
     width: 45%;
     display: flex;
     flex-direction: column;
 }
-
-.div10 {
+.p1 {
     font-size: 20px;
     color: #29252d;
     line-height: 1.5;
     margin-bottom: 45px;
 }
-
-.div11 {
+.div9 {
     display: flex;
     gap: 15px;
 }
-
-.div12, .div13 {
+.p2{
     width: 190px;
     height: 115px;
     background-color: white;
@@ -238,64 +221,46 @@ header button h3{
     color: #777;
     line-height: 1.6;
 }
-
-.div14 {
+.p3{
     font-size: 20px;
     color: #29252d;
     line-height: 1.5;
     margin-top: 40px;
 }
-
-
 .container3 {
     background-color: #f6f3ff;
     width: 100%;
     padding: 35px 0px;
     text-align: center;
 }
-
 .container3 h1 {
     font-size: 36px;
     font-weight: 700;
     line-height: 1.4;
     margin-bottom: 12px;
 }
-
-.container3 .subtitle {
+.p4 {
     font-size: 20px;
     color: #888;
     line-height: 1.6;
     margin-bottom: 35px;
 }
-
-.div15 {
+.div10 {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 35px 25px;
     align-items: center;
 }
-
-.div16,
-.div17,
-.div18,
-.div19,
-.div20,
-.div21 {
+.div11{
     display: flex;
     flex-direction: column;
     align-items: center;
     min-width: 320px;
 }
-.div16,
-.div19{
+.div12{
     margin-top: 40px;
 }
-.div16 p,
-.div17 p,
-.div18 p,
-.div19 p,
-.div20 p,
-.div21 p {
+.div11 p{
     font-size: 18px;
     line-height: 1.5;
     color: #555;
@@ -305,84 +270,66 @@ header button h3{
     background: #f7f5ff;
     overflow: hidden;
 }
-
-.div29 {
+.div13 {
     width: 1140px;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
-
-.div30 {
+.div14{
     padding-left: 40px;
 }
-
-.div31 {
+.div14 h2 {
     font-size: 36px;
     font-weight: 700;
     line-height: 1.4;
     color: #333;
     margin-bottom: 10px;
+    min-width: 623px;
 }
-
-.div32 {
+.p5{
     font-size: 20px;
     line-height: 1.6;
     color: #777;
     margin-bottom: 32px;
 }
-
-.div33 {
+.div15 {
     display: flex;
     gap: 45px;
     margin-bottom: 28px;
 }
-
-.div34{
+.div16{
     display: flex;
     align-items: flex-start;
     gap: 20px;
 
 }
-.div36 {
+.div16 p{
     font-size: 16px;
     line-height: 1.5;
     color: #333;
 }
-.div40 {
-    font-size: 20px;
-    line-height: 1.7;
-    color: #666;
-}
-
-.div41 {
+.div17 {
     width: 650px;
     height: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-end;
 }
-
-.div42 {
+.div17 img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
 }
-
-
-
-
-
 .container5 {
     width: 100%;
     height: 555px;
     background: #7561f5;
     overflow: hidden;
 }
-
-.div43 {
+.div18 {
     width: 1200px;
     height: 100%;
     margin: 0 auto;
@@ -390,14 +337,12 @@ header button h3{
     align-items: center;
     justify-content: space-between;
 }
-
-.div44 {
+.div19 {
     width: 580px;
     padding-left: 60px;
     z-index: 2;
 }
-
-.div45 {
+.div19 h1 {
     min-width: 700px;
     font-size: 48px;
     line-height: 1.2;
@@ -405,38 +350,29 @@ header button h3{
     font-weight: 700;
     margin-bottom: 20px;
 }
-
-.div45 span {
+.div19 h1 span {
     color: #FFCF3C;
 }
-
-.div46 {
+.p6 {
     font-size: 24px;
     color: white;
     margin-bottom: 40px;
 }
-
-.div47 {
+.div20 {
     display: flex;
     gap: 15px;
     margin-bottom: 22px;
 }
-
-.div48,
-.div49 {
+.div21 {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-
-.div48 label,
-.div49 label {
+.div21 label {
     font-size: 12px;
     color: white;
 }
-
-.div48 input,
-.div49 input {
+.div21 input {
     width: 225px;
     height: 45px;
     border: none;
@@ -448,21 +384,18 @@ header button h3{
     font-size: 12px;
     background: white;
 }
-
-.div50 {
+.div21 {
     display: flex;
     align-items: center;
     gap: 20px;
 }
-
-.div51 {
+.div21 p {
     width: 225px;
     font-size: 10px;
     line-height: 1.5;
     color: #dedaff;
 }
-
-.div52 {
+.div21 button {
     width: 225px;
     height: 45px;
     border: none;
@@ -474,26 +407,23 @@ header button h3{
     font-size: 13px;
 
 }
-
-.div53 {
+.div22 {
     width: 540px;
     height: 555px;
     overflow: hidden;
     margin-top: 55px;
 }
-
-.div54 {
+.div22 img {
     height: 90%;
     object-fit: cover;
 }
-
 .container6 {
     width: 100%;
     background: #f7f5ff;
     overflow: hidden;
+    padding-bottom: 50px;
 }
-
-.div55 {
+.div23 {
     width: 100%;
     height: 100%;
     display: flex;
@@ -501,8 +431,7 @@ header button h3{
     align-items: center;
     padding-top: 55px;
 }
-
-.div56 {
+.div23 h2{
     font-size: 36px;
     text-align: center;
     line-height: 1.4;
@@ -510,60 +439,47 @@ header button h3{
     font-weight: 700;
     margin-bottom: 12px;
 }
-
-.div57 {
+.p7 {
     text-align: center;
     font-size: 20px;
     line-height: 1.6;
     color: #888;
     margin-bottom: 22px;
 }
-
-.div58 {
+.div24 {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
 }
-
-.div59,
-.div61,
-.div63,
-.div65 {
+.div25 {
     height: 315px;
     background: #fff;
     border-radius: 13px;
     padding: 22px 56px;
 }
-.div59 p,
-.div61 p,
-.div63 p,
-.div65 p {
+.div25 p {
     font-size: 16px;
     line-height: 1.65;
     color: #555;
     text-align: left;
 }
-
-.div67 {
+.p8 {
     text-align: center;
-    font-size: 10px;
+    font-size: 16px;
     line-height: 1.7;
     color: #777;
     margin-top: 24px;
     margin-bottom: 14px;
 }
-
-.div68 {
+.div23 button {
     width: 160px;
     height: 35px;
     background: #ed5953;
     color: white;
     border: none;
-     border-radius: 15px;
+    border-radius: 15px;
     border-bottom-left-radius: 50px ;
     border-top-right-radius: 50px ;
     font-size: 10px;
     cursor: pointer;
 }
-
-
