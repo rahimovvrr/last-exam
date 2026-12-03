@@ -370,3 +370,119 @@ header button h3{
     object-fit: cover;
     object-position: center;
 }
+
+
+
+
+
+.container5 {
+    width: 100%;
+    height: 555px;
+    background: #7561f5;
+    overflow: hidden;
+}
+
+.div43 {
+    width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.div44 {
+    width: 580px;
+    padding-left: 60px;
+    z-index: 2;
+}
+
+.div45 {
+    min-width: 700px;
+    font-size: 48px;
+    line-height: 1.2;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.div45 span {
+    color: #FFCF3C;
+}
+
+.div46 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.div47 {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.div48,
+.div49 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.div48 label,
+.div49 label {
+    font-size: 12px;
+    color: white;
+}
+
+.div48 input,
+.div49 input {
+    width: 225px;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    border-bottom-left-radius: 50px ;
+    border-top-right-radius: 50px ;
+    padding: 0 20px;
+    font-size: 12px;
+    background: white;
+}
+
+.div50 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.div51 {
+    width: 225px;
+    font-size: 10px;
+    line-height: 1.5;
+    color: #dedaff;
+}
+
+.div52 {
+    width: 225px;
+    height: 45px;
+    border: none;
+    border-radius: 15px;
+    border-bottom-left-radius: 50px ;
+    border-top-right-radius: 50px ;
+    background: #28bd87;
+    color: white;
+    font-size: 13px;
+
+}
+
+.div53 {
+    width: 540px;
+    height: 555px;
+    overflow: hidden;
+    margin-top: 55px;
+}
+
+.div54 {
+    height: 90%;
+    object-fit: cover;
+}
