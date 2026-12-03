@@ -171,3 +171,72 @@ header button h3{
 .yellow {
     color: #e8c64d;
 }
+
+.container2 {
+    width: 100%;
+    background-color: #f6f3ff;
+    padding: 30px 50px;
+    min-height: 600px;
+}
+
+.container2 h1 {
+    text-align: center;
+    font-size: 36px;
+    color: #29252d;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.div7 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.div8 {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.div8 img {
+    width: 100%;
+    max-width: 480px;
+}
+
+.div9 {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+}
+
+.div10 {
+    font-size: 20px;
+    color: #29252d;
+    line-height: 1.5;
+    margin-bottom: 45px;
+}
+
+.div11 {
+    display: flex;
+    gap: 15px;
+}
+
+.div12, .div13 {
+    width: 190px;
+    height: 115px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+}
+
+.div14 {
+    font-size: 20px;
+    color: #29252d;
+    line-height: 1.5;
+    margin-top: 40px;
+}
