@@ -1,0 +1,130 @@
+header{
+    display: flex;
+    align-items: center ;
+    margin-left: 100px ;
+    margin-right: 100px ;
+    justify-content: space-around;
+    margin-bottom: 25px;
+}
+header p{
+    font-size: 13px;
+    font-weight: 400;
+    color: #AFACC9;
+}
+.div1{
+    display: flex;
+    gap: 10px;
+}
+i{
+    width: 16px;
+    height: 16px;
+    color: #5B45FF;
+    border: 1px solid #E1DEFC;
+    border-radius: 12px;
+    padding: 12px;
+}
+header h2{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2D2D2D;
+}
+header button{
+    display: flex;
+    align-items: center;
+    padding: 5px 20px;
+    background-color: #2DBC7C;
+    border: none;
+    border-radius: 15px;
+    border-bottom-left-radius:30px ;
+}
+header button i{
+    color: white;
+    border: none;
+}
+header button h3{
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+.div2{
+    margin-bottom: 10px;
+    display: flex;
+    margin-left: 100px ;
+    margin-right: 100px ;
+    justify-content: space-between;
+    border-top: 1px solid #F5F4FF;
+}
+.div2 h3{
+    font-size: 16px;
+    font-weight: 400;
+    color: #8682A7;
+}
+.div2 span{
+    color: #513CF3;
+}
+.container1{
+    max-width: 1100px;
+    margin: auto;
+}
+.div4 {
+    display: flex;
+    align-items: center;
+    width: 520px;
+    height: 55px;
+    background-color: #eeebfc;
+    border-radius: 15px;
+    border-bottom-left-radius: 50px ;
+    border-top-right-radius: 50px ;
+    padding-left: 30px;
+    overflow: hidden;
+}
+
+.div5 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.div5 span {
+    font-size: 16px;
+    color: #777;
+}
+
+.div5 input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.div4 button {
+    height: 55px;
+    width: 240px;
+    border: none;
+    border-radius: 15px;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    background: linear-gradient(90deg, #5635f5, #693df5);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    overflow: hidden;
+}
+.container1{
+    display: flex;
+}
+.div3 h1{
+    font-size: 46px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+.div3 p{
+    font-size: 20px;
+    font-weight: 400;
+    color: #8682A7;
+    line-height: 1.5;
+    margin-bottom: 45px;
+}
