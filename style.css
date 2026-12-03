@@ -451,8 +451,11 @@ header button h3{
     grid-template-columns: repeat(4, 1fr);
     gap: 12px;
 }
+.div25 img{
+    margin-bottom: 30px;
+}
 .div25 {
-    height: 315px;
+    height: 355px;
     background: #fff;
     border-radius: 13px;
     padding: 22px 56px;
